@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo plomo claro -->
+    <color name="bg_gray">#F2F4F6</color>
+
+    <!-- Blanco tarjetas -->
+    <color name="card_white">#FFFFFF</color>
+
+    <!-- Verde oscuro (como el modelo) -->
+    <color name="green_main">#097F7F</color>
+
+    <!-- Verde bajito para el fondo de íconos (cuadrito redondeado) -->
+    <color name="green_icon_bg">#E6F5F2</color>
+
+    <!-- Gris para el circulito detrás del ícono de persona -->
+    <color name="user_bg_gray">#E6E9EE</color>
+
+    <!-- Texto y grises -->
+    <color name="text_dark">#1F2937</color>
+    <color name="text_gray">#6B7280</color>
+
+    <!-- Íconos bottom bar -->
+    <color name="icon_gray">#9CA3AF</color>
+
+    <!-- Rojo cerrar sesión -->
+    <color name="danger_red">#E53935</color>
+
+    <!-- Divider (línea separadora) -->
+    <color name="divider">#E7EBEF</color>
+</resources>

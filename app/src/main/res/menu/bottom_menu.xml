@@ -1,0 +1,23 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Inicio" />
+
+    <item
+        android:id="@+id/nav_boletas"
+        android:icon="@drawable/ic_receipt"
+        android:title="Boletas" />
+
+    <item
+        android:id="@+id/nav_analisis"
+        android:icon="@drawable/ic_bar_chart"
+        android:title="Análisis" />
+
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="Ajustes" />
+
+</menu>
